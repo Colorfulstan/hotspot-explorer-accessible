@@ -1,4 +1,5 @@
 {
   "plugins": ["prettier-plugin-tailwindcss"],
+  "proseWrap": "never",
   "tailwindStylesheet": "./src/style.css"
 }

@@ -13,13 +13,13 @@ Für geänderte Texte oder Bildgrößen reicht Schritt 3. Er lädt nur das Gemä
 
 ## Dateien
 
-| Datei                  | Inhalt                                                                     |
-| ---------------------- | -------------------------------------------------------------------------- |
-| `sources/de_rows.json` | Tabelle aus dem Wikipedia-Artikel, Revision fest in `fetch_sources.py`     |
-| `sources/matches.json` | Position jedes Ausschnitts im Gemälde (Pixel) und Trefferwert              |
-| `manual/`              | Ausschnitte ohne Vorlage auf Commons, von Hand aus dem Gemälde geschnitten |
-| `labels.py`            | kurze Labels am Punkt (eigene Texte)                                       |
-| `scenes.py`            | Beschreibung der Szene, zugleich Alternativtext (eigene Texte)             |
+| Datei | Inhalt |
+| --- | --- |
+| `sources/de_rows.json` | Tabelle aus dem Wikipedia-Artikel, Revision fest in `fetch_sources.py` |
+| `sources/matches.json` | Position jedes Ausschnitts im Gemälde (Pixel) und Trefferwert |
+| `manual/` | Ausschnitte ohne Vorlage auf Commons, von Hand aus dem Gemälde geschnitten |
+| `labels.py` | kurze Labels am Punkt (eigene Texte) |
+| `scenes.py` | Beschreibung der Szene, zugleich Alternativtext (eigene Texte) |
 
 ## Vorgehen
 
