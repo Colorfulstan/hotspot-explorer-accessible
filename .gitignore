@@ -30,3 +30,9 @@ docs-internal
 # Data-prep downloads (painting, Commons thumbnails)
 .cache
 __pycache__
+
+*storybook.log
+storybook-static
+
+# Claude desktop app: dev server config for the preview pane
+.claude/launch.json

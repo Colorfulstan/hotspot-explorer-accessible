@@ -1,3 +1,5 @@
+// For more info, see https://github.com/storybookjs/eslint-plugin-storybook#configuration-flat-config-format
+import storybook from "eslint-plugin-storybook";
 import js from "@eslint/js";
 import globals from "globals";
 import tseslint from "typescript-eslint";
@@ -24,6 +26,7 @@ export default defineConfig([
     languageOptions: { parserOptions: { parser: tseslint.parser } },
   },
   ...pluginVueA11y.configs["flat/recommended"],
+  ...storybook.configs["flat/recommended"],
   // Must stay last: turns off rules that conflict with Prettier
   eslintConfigPrettier,
 ]);
