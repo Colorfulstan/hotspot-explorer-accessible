@@ -1,0 +1,2263 @@
+[
+  {
+    "id": "teufel-aufs-kissen-binden",
+    "label": "Teufel aufs Kissen binden",
+    "title": "Den Teufel aufs Kissen binden",
+    "original": "De duivel op het kussen binden",
+    "content": "Durch Starrköpfigkeit selbst den Teufel überwinden.",
+    "scene": "Eine Frau in rotem Kleid kniet über einem roten Kissen und bindet einen kleinen gehörnten Teufel darauf fest.",
+    "x": 6.34,
+    "y": 90.74,
+    "orientation": "right",
+    "crop": {
+      "x": 0.0,
+      "y": 82.5,
+      "width": 15.55,
+      "height": 16.48
+    }
+  },
+  {
+    "id": "pfeilerbeisser",
+    "label": "Pfeilerbeißer",
+    "title": "Ein Pfeilerbeißer",
+    "original": "Een pilaarbijter",
+    "content": "Jemand ist ein scheinheiliger Heuchler.",
+    "scene": "Ein Mann in blauem Wams umklammert eine Säule und beißt hinein.",
+    "x": 2.63,
+    "y": 80.03,
+    "orientation": "right",
+    "crop": {
+      "x": 0.0,
+      "y": 71.55,
+      "width": 16.0,
+      "height": 16.95
+    }
+  },
+  {
+    "id": "feuer-und-wasser-tragen",
+    "label": "Feuer und Wasser tragen",
+    "title": "Sie trägt Feuer in der einen, Wasser in der anderen Hand",
+    "original": "Geloof nooit iemand die in de ene hand water en de andere hand vuur draagt",
+    "content": "Jemand ist eine doppelzüngige Person.",
+    "scene": "Eine Frau mit weißer Haube trägt in einer Hand eine Zange mit glühender Kohle, in der anderen einen Eimer Wasser.",
+    "x": 8.33,
+    "y": 78.2,
+    "orientation": "right",
+    "crop": {
+      "x": 0.0,
+      "y": 68.73,
+      "width": 17.89,
+      "height": 18.95
+    }
+  },
+  {
+    "id": "mit-dem-kopf-durch-die-wand",
+    "label": "Mit dem Kopf durch die Wand",
+    "title": "Jemand will mit dem Kopf durch die Wand",
+    "original": "Met het hoofd tegen de muur lopen",
+    "content": "Stur und unbedacht etwas Unmögliches versuchen.",
+    "scene": "Ein Mann in Rüstung und weißem Kittel rennt mit dem Kopf gegen eine Ziegelmauer.",
+    "x": 17.43,
+    "y": 84.09,
+    "orientation": "right",
+    "crop": {
+      "x": 8.38,
+      "y": 74.5,
+      "width": 18.1,
+      "height": 19.18
+    }
+  },
+  {
+    "id": "ein-schuh-ein-fuss-barfuss",
+    "label": "Ein Schuh, ein Fuß barfuß",
+    "title": "An einem Fuß einen Schuh, der andere barfuß",
+    "original": "Aan de ene voet een schoen, de ander blootvoets",
+    "content": "Gleichgewicht ist entscheidend.",
+    "scene": "Ein Mann trägt an einem Fuß einen Schuh, der andere ist nackt.",
+    "x": 16.08,
+    "y": 90.21,
+    "orientation": "right",
+    "crop": {
+      "x": 10.42,
+      "y": 84.21,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "scheren-nicht-schinden",
+    "label": "Scheren, nicht schinden",
+    "title": "Scher sie ab, doch schinde sie nicht",
+    "original": null,
+    "content": "Opfere nicht für einen kurzfristigen Vorteil die Erträge der Zukunft; suche nicht um jeden Preis deinen Vorteil.",
+    "scene": "Ein Mann sitzt auf einem Schemel und schert ein Schaf auf seinem Schoß. Hinter ihm schert ein zweiter Mann ein Schwein.",
+    "x": 27.09,
+    "y": 89.45,
+    "orientation": "right",
+    "crop": {
+      "x": 19.54,
+      "y": 81.45,
+      "width": 15.11,
+      "height": 16.0
+    }
+  },
+  {
+    "id": "das-schaf-scheren",
+    "label": "Das Schaf scheren",
+    "title": "Man muss das Schaf scheren, um seine Wolle zu haben",
+    "original": "Men moet de schapen scheren al naar ze wol hebben",
+    "content": "Man muss eine Arbeit tun, um den Lohn zu erhalten.",
+    "scene": "Ein Mann schert ein Schaf auf seinem Schoß, die Wolle liegt vor ihm am Boden.",
+    "x": 27.09,
+    "y": 89.45,
+    "orientation": "right",
+    "crop": {
+      "x": 19.54,
+      "y": 81.45,
+      "width": 15.11,
+      "height": 16.0
+    }
+  },
+  {
+    "id": "schafe-und-ferkel-scheren",
+    "label": "Schafe und Ferkel scheren",
+    "title": "Der eine schert Schafe, der andere Ferkel",
+    "original": "De een scheert schapen, de ander varkens",
+    "content": "Der eine lebt im Überfluss, der andere in Not.",
+    "scene": "Ein Mann schert ein Schaf, neben ihm schert ein zweiter Mann ein Ferkel.",
+    "x": 30.09,
+    "y": 85.97,
+    "orientation": "right",
+    "crop": {
+      "x": 20.04,
+      "y": 75.33,
+      "width": 20.11,
+      "height": 21.3
+    }
+  },
+  {
+    "id": "geduldig-wie-ein-lamm",
+    "label": "Geduldig wie ein Lamm",
+    "title": "Geduldig wie ein Lamm sein",
+    "original": "Zo mak als een lammetje",
+    "content": "Sehr geduldig sein.",
+    "scene": "Ein Schaf liegt mit zusammengebundenen Beinen still auf dem Boden.",
+    "x": 36.17,
+    "y": 93.92,
+    "orientation": "right",
+    "crop": {
+      "x": 30.51,
+      "y": 87.92,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "der-blaue-mantel",
+    "label": "Der blaue Mantel",
+    "title": "Dem Mann einen blauen Mantel umhängen",
+    "original": "Zij hangt haar man de blauwe huik om",
+    "content": "Jemanden betrügen.",
+    "scene": "Eine Frau in rotem Kleid hängt ihrem Mann einen blauen Mantel um.",
+    "x": 46.41,
+    "y": 75.96,
+    "orientation": "right",
+    "crop": {
+      "x": 35.35,
+      "y": 64.25,
+      "width": 22.12,
+      "height": 23.43
+    }
+  },
+  {
+    "id": "brunnen-zuschuetten",
+    "label": "Brunnen zuschütten",
+    "title": "Er schüttet den Brunnen zu, nachdem das Kalb ertrunken ist",
+    "original": "Als het kalf verdronken is, dempt men de put",
+    "content": "Es wird erst etwas unternommen, wenn es zu spät ist.",
+    "scene": "Ein Mann schaufelt einen Brunnen zu, in dem schon ein Kalb ertrunken liegt.",
+    "x": 49.55,
+    "y": 88.21,
+    "orientation": "right",
+    "crop": {
+      "x": 38.82,
+      "y": 76.85,
+      "width": 21.46,
+      "height": 22.73
+    }
+  },
+  {
+    "id": "rosen-vor-die-saeue",
+    "label": "Rosen vor die Säue",
+    "title": "Rosen (Perlen) vor die Säue werfen",
+    "original": "Men moet geen rozen (paarlen) voor de zwijnen werpen",
+    "content": "Verschwendung an Unwürdige.",
+    "scene": "Ein Mann im braunen Kittel streut Rosen vor eine Gruppe Schweine.",
+    "x": 58.92,
+    "y": 76.33,
+    "orientation": "right",
+    "crop": {
+      "x": 48.87,
+      "y": 65.67,
+      "width": 20.11,
+      "height": 21.3
+    }
+  },
+  {
+    "id": "sich-kruemmen",
+    "label": "Sich krümmen",
+    "title": "Wer durch die Welt will, muss sich krümmen",
+    "original": "Men moet zich krommen, wil men door de wereld kommen",
+    "content": "Wer etwas werden will, muss sich anpassen oder anstrengen.",
+    "scene": "Ein Mann kriecht gebückt durch eine große Weltkugel.",
+    "x": 62.62,
+    "y": 90.56,
+    "orientation": "right",
+    "crop": {
+      "x": 54.35,
+      "y": 81.8,
+      "width": 16.55,
+      "height": 17.52
+    }
+  },
+  {
+    "id": "welt-am-daumen",
+    "label": "Welt am Daumen",
+    "title": "Er lässt die Welt am Daumen tanzen",
+    "original": "Hij laat de wereld op zijn duim draaien",
+    "content": "Andere nach seiner Pfeife tanzen lassen.",
+    "scene": "Ein vornehmer Mann in rotem Gewand lässt eine kleine Weltkugel auf seinem Daumen kreisen.",
+    "x": 70.7,
+    "y": 85.02,
+    "orientation": "right",
+    "crop": {
+      "x": 59.42,
+      "y": 73.08,
+      "width": 22.56,
+      "height": 23.9
+    }
+  },
+  {
+    "id": "um-den-vorteil-reissen",
+    "label": "Um den Vorteil reißen",
+    "title": "Jeder reißt sich um seinen Vorteil",
+    "original": "Ze trekken om het langst",
+    "content": "Jeder will gewinnen.",
+    "scene": "Zwei Männer ziehen an einem Stück Brot um die Wette, jeder will das längere Ende.",
+    "x": 80.17,
+    "y": 78.08,
+    "orientation": "right",
+    "crop": {
+      "x": 70.76,
+      "y": 68.1,
+      "width": 18.84,
+      "height": 19.95
+    }
+  },
+  {
+    "id": "verschuetteter-brei",
+    "label": "Verschütteter Brei",
+    "title": "Wer seinen Brei verschüttet hat, kann nicht wieder alles einsammeln",
+    "original": "Die zijn pap gemorst heeft kan niet alles weer oprapen",
+    "content": "Ein Schaden ist nicht wieder gutzumachen.",
+    "scene": "Ein Mann kniet neben einem umgekippten Topf und versucht, den verschütteten Brei wieder aufzulöffeln.",
+    "x": 81.49,
+    "y": 91.49,
+    "orientation": "right",
+    "crop": {
+      "x": 74.33,
+      "y": 83.9,
+      "width": 14.33,
+      "height": 15.17
+    }
+  },
+  {
+    "id": "stock-ins-rad",
+    "label": "Stock ins Rad",
+    "title": "Einen Stock ins Rad halten",
+    "original": "Een stok in het wiel steken",
+    "content": "Jemanden sabotieren.",
+    "scene": "Ein Mann steckt einen Stock zwischen die Speichen eines Rades.",
+    "x": 74.62,
+    "y": 89.09,
+    "orientation": "right",
+    "crop": {
+      "x": 68.73,
+      "y": 82.85,
+      "width": 11.78,
+      "height": 12.47
+    }
+  },
+  {
+    "id": "am-geldbeutel-festhalten",
+    "label": "Am Geldbeutel festhalten",
+    "title": "Sich an der Seite des Geldbeutels festhalten",
+    "original": "Liefde is waar de geldbuidel hangt",
+    "content": "Die Liebe hängt auf der Seite des Geldbeutels; sich an finanziellen Vorteilen orientieren.",
+    "scene": "Ein Mann in weißem Hemd lehnt an einem Baum. An seinem Gürtel hängt ein roter Geldbeutel.",
+    "x": 85.95,
+    "y": 77.19,
+    "orientation": "left",
+    "crop": {
+      "x": 75.96,
+      "y": 66.6,
+      "width": 19.99,
+      "height": 21.18
+    }
+  },
+  {
+    "id": "harke-ohne-stiel",
+    "label": "Harke ohne Stiel",
+    "title": "Eine Harke ohne Stiel",
+    "original": "Een hark zonder steel",
+    "content": "Etwas ist unbrauchbar.",
+    "scene": "Auf einem schrägen Brett liegt eine Harke ohne Stiel, darunter kriecht ein Mann.",
+    "x": 92.92,
+    "y": 88.21,
+    "orientation": "left",
+    "crop": {
+      "x": 87.25,
+      "y": 82.21,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "von-brot-zu-brot",
+    "label": "Von Brot zu Brot",
+    "title": "Er geht von einem Brot zum anderen",
+    "original": "Niet van het ene brood tot het andere weten te geraken",
+    "content": "Mit seinem Geld nicht auskommen.",
+    "scene": "Ein Mann streckt sich über einen Tisch, kann aber nicht von einem Brot zum anderen reichen.",
+    "x": 90.46,
+    "y": 85.04,
+    "orientation": "left",
+    "crop": {
+      "x": 81.74,
+      "y": 75.8,
+      "width": 17.44,
+      "height": 18.48
+    }
+  },
+  {
+    "id": "das-beilchen-suchen",
+    "label": "Das Beilchen suchen",
+    "title": "Das Beilchen suchen",
+    "original": "Het bijltje zoeken",
+    "content": "Einen Ausweg oder eine Ausrede suchen.",
+    "scene": "Unter einem Tisch sucht ein Mann mit einer Laterne nach etwas, daneben liegt ein Beil.",
+    "x": 93.88,
+    "y": 92.33,
+    "orientation": "left",
+    "crop": {
+      "x": 85.89,
+      "y": 84.85,
+      "width": 14.11,
+      "height": 14.95
+    }
+  },
+  {
+    "id": "sein-licht-leuchten-lassen",
+    "label": "Sein Licht leuchten lassen",
+    "title": "Er kann sein Licht leuchten lassen",
+    "original": "Zijn licht ergens op laten schijnen",
+    "content": "Jemand kann gut zeigen, was er kann.",
+    "scene": "Ein Mann leuchtet mit einer Laterne unter einen Tisch.",
+    "x": 93.88,
+    "y": 92.33,
+    "orientation": "left",
+    "crop": {
+      "x": 85.89,
+      "y": 84.85,
+      "width": 14.11,
+      "height": 14.95
+    }
+  },
+  {
+    "id": "grosse-laterne-kleines-licht",
+    "label": "Große Laterne, kleines Licht",
+    "title": "Eine große Laterne mit einem kleinen Licht",
+    "original": "Een grote lantaarn en een klein licht",
+    "content": "Viel Gerede mit wenig Sinn dahinter.",
+    "scene": "Ein Mann trägt eine große Laterne, in der nur ein kleines Licht brennt.",
+    "x": 93.88,
+    "y": 92.33,
+    "orientation": "left",
+    "crop": {
+      "x": 85.89,
+      "y": 84.85,
+      "width": 14.11,
+      "height": 14.95
+    }
+  },
+  {
+    "id": "mit-der-laterne-suchen",
+    "label": "Mit der Laterne suchen",
+    "title": "Etwas muss mit der Laterne gesucht werden",
+    "original": "Met een lantaarn te zoeken",
+    "content": "Etwas ist schwer zu finden.",
+    "scene": "Ein Mann sucht mit einer Laterne unter einem Tisch.",
+    "x": 93.88,
+    "y": 92.33,
+    "orientation": "left",
+    "crop": {
+      "x": 85.89,
+      "y": 84.85,
+      "width": 14.11,
+      "height": 14.95
+    }
+  },
+  {
+    "id": "axt-nach-dem-stamm",
+    "label": "Axt nach dem Stamm",
+    "title": "Die Axt nach dem Stamm werfen",
+    "original": "De bijl naar de steel werpen",
+    "content": "Etwas aufgeben.",
+    "scene": "Unter einem Strohdach liegt ein Holzklotz, daneben greift eine Frau nach einem Ei.",
+    "x": 87.71,
+    "y": 59.77,
+    "orientation": "left",
+    "crop": {
+      "x": 82.04,
+      "y": 53.77,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "der-hering-braet-nicht",
+    "label": "Der Hering brät nicht",
+    "title": "Der Hering brät hier nicht",
+    "original": "De haring braadt hier niet",
+    "content": "Etwas läuft nicht nach Plan.",
+    "scene": "Ein barfüßiger Mann hockt am Feuer und hält Heringe auf einem Rost. Auf dem Kopf trägt er einen Deckel.",
+    "x": 4.45,
+    "y": 64.91,
+    "orientation": "right",
+    "crop": {
+      "x": 0.0,
+      "y": 58.5,
+      "width": 12.11,
+      "height": 12.83
+    }
+  },
+  {
+    "id": "hering-wegen-des-rogens",
+    "label": "Hering wegen des Rogens",
+    "title": "Er brät den ganzen Hering wegen des Rogens",
+    "original": "De haring braden om de hom of kuit",
+    "content": "Etwas Großes opfern, um eine Kleinigkeit zu erreichen.",
+    "scene": "Ein Mann hockt am Feuer und brät Heringe auf einem Rost.",
+    "x": 4.45,
+    "y": 64.91,
+    "orientation": "right",
+    "crop": {
+      "x": 0.0,
+      "y": 58.5,
+      "width": 12.11,
+      "height": 12.83
+    }
+  },
+  {
+    "id": "deckel-auf-dem-kopf",
+    "label": "Deckel auf dem Kopf",
+    "title": "Einen Deckel auf dem Kopf tragen",
+    "original": "Een deksel op zijn kop hebben",
+    "content": "Die Verantwortung für etwas tragen.",
+    "scene": "Ein Mann hockt mit einem Deckel auf dem Kopf an einer Feuerstelle.",
+    "x": 3.91,
+    "y": 60.91,
+    "orientation": "right",
+    "crop": {
+      "x": 0.0,
+      "y": 54.91,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "hering-an-den-kiemen",
+    "label": "Hering an den Kiemen",
+    "title": "Der Hering hängt an seinen eigenen Kiemen",
+    "original": "De haring hangt aan zijn eigen kieuwen",
+    "content": "Man muss die Verantwortung für sein Handeln übernehmen.",
+    "scene": "Unter einem Vordach hängt ein einzelner Hering an seinen Kiemen.",
+    "x": 2.78,
+    "y": 50.78,
+    "orientation": "right",
+    "crop": {
+      "x": 0.0,
+      "y": 44.77,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "mehr-als-ein-hering",
+    "label": "Mehr als ein Hering",
+    "title": "Es steckt mehr als ein frischer Hering drin",
+    "original": "Daar steekt meer in dan een enkele panharing",
+    "content": "Etwas nicht auf den ersten Blick erkennen können.",
+    "scene": "Ein einzelner Hering hängt unter einem Vordach vor einer dunklen Wand.",
+    "x": 2.78,
+    "y": 50.78,
+    "orientation": "right",
+    "crop": {
+      "x": 0.0,
+      "y": 44.77,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "rauch-und-eisen",
+    "label": "Rauch und Eisen",
+    "title": "Der Rauch kann dem Eisen nicht schaden",
+    "original": "De rook kan het hangerijzer niet deren",
+    "content": "Man muss akzeptieren, was man nicht ändern kann.",
+    "scene": "In einer dunklen Feuerstelle hängt ein Kesselhaken im Rauch.",
+    "x": 6.24,
+    "y": 58.61,
+    "orientation": "right",
+    "crop": {
+      "x": 0.0,
+      "y": 50.02,
+      "width": 16.22,
+      "height": 17.18
+    }
+  },
+  {
+    "id": "die-sau-zieht-den-zapfen",
+    "label": "Die Sau zieht den Zapfen",
+    "title": "Hier zieht die Sau den Zapfen raus",
+    "original": "De zeug loopt met de tap weg",
+    "content": "Nachlässigkeit rächt sich.",
+    "scene": "Eine Sau zieht den Zapfen aus einem Fass, das Bier läuft in eine Schüssel am Boden.",
+    "x": 14.75,
+    "y": 72.49,
+    "orientation": "right",
+    "crop": {
+      "x": 8.54,
+      "y": 65.9,
+      "width": 12.44,
+      "height": 13.18
+    }
+  },
+  {
+    "id": "der-katze-die-schelle",
+    "label": "Der Katze die Schelle",
+    "title": "Er hängt der Katze die Schelle an",
+    "original": "De kat de bel aanbinden",
+    "content": "Ein Unternehmen ausposaunen und dadurch gefährden.",
+    "scene": "Ein Mann in Rüstung hängt einer Katze eine Schelle um.",
+    "x": 25.29,
+    "y": 68.6,
+    "orientation": "right",
+    "crop": {
+      "x": 19.62,
+      "y": 62.6,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "bis-an-die-zaehne-bewaffnet",
+    "label": "Bis an die Zähne bewaffnet",
+    "title": "Bis an die Zähne bewaffnet sein",
+    "original": "Tot de tanden bewapend",
+    "content": "Schwer bewaffnet sein.",
+    "scene": "Ein Mann steckt von Kopf bis Fuß in einer Rüstung und hält ein Messer zwischen den Zähnen.",
+    "x": 25.29,
+    "y": 68.6,
+    "orientation": "right",
+    "crop": {
+      "x": 19.62,
+      "y": 62.6,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "in-harnisch-sein",
+    "label": "In Harnisch sein",
+    "title": "In Harnisch sein",
+    "original": "In het harnas steken",
+    "content": "Wütend sein.",
+    "scene": "Ein Mann sitzt in voller Rüstung an der Hauswand.",
+    "x": 25.29,
+    "y": 68.6,
+    "orientation": "right",
+    "crop": {
+      "x": 19.62,
+      "y": 62.6,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "kunkeln-und-spinnen",
+    "label": "Kunkeln und spinnen",
+    "title": "Die eine kunkelt, was die andere spinnt",
+    "original": "De een rokkent wat de ander spint",
+    "content": "Etwas weitertratschen.",
+    "scene": "Zwei alte Frauen sitzen beieinander, die eine spinnt, die andere wickelt das Garn auf den Rocken.",
+    "x": 36.13,
+    "y": 71.91,
+    "orientation": "right",
+    "crop": {
+      "x": 27.24,
+      "y": 62.5,
+      "width": 17.77,
+      "height": 18.82
+    }
+  },
+  {
+    "id": "kein-schwarzer-hund",
+    "label": "Kein schwarzer Hund",
+    "title": "Dafür sorgen, dass kein schwarzer Hund dazwischen kommt",
+    "original": "Zorg dat daar geen zwarte hond tussen komt",
+    "content": "Aufpassen, dass etwas nicht schiefgeht.",
+    "scene": "Zwischen zwei spinnenden Frauen läuft ein schwarzer Hund hindurch.",
+    "x": 38.33,
+    "y": 77.38,
+    "orientation": "right",
+    "crop": {
+      "x": 32.67,
+      "y": 71.38,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "gestochenes-schwein",
+    "label": "Gestochenes Schwein",
+    "title": "Das Schwein ist durch den Bauch gestochen",
+    "original": "Het varken is door de buik gestoken",
+    "content": "Etwas ist unwiderruflich entschieden.",
+    "scene": "Ein Mann sticht einem Schwein ein Messer in den Bauch.",
+    "x": 56.54,
+    "y": 67.03,
+    "orientation": "right",
+    "crop": {
+      "x": 50.88,
+      "y": 61.02,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "zwei-hunde-ein-knochen",
+    "label": "Zwei Hunde, ein Knochen",
+    "title": "Zwei Hunde an einem Bein (Knochen) kommen selten überein",
+    "original": "Twee honden aen eenen beene, si draghen selden wel overeene",
+    "content": "Sich erbittert um eine Sache streiten.",
+    "scene": "Zwei Hunde schnuppern an einem einzigen Knochen.",
+    "x": 65.8,
+    "y": 64.66,
+    "orientation": "right",
+    "crop": {
+      "x": 60.13,
+      "y": 58.66,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "flachsbart-fuer-gott",
+    "label": "Flachsbart für Gott",
+    "title": "Er bindet Gott einen flächsernen Bart um",
+    "original": "Voor God een baard van vlas maken",
+    "content": "Betrug unter der Maske der Scheinheiligkeit.",
+    "scene": "Ein Mönch bindet einem thronenden Christus einen Bart aus Flachs um.",
+    "x": 72.78,
+    "y": 66.38,
+    "orientation": "right",
+    "crop": {
+      "x": 65.89,
+      "y": 59.08,
+      "width": 13.78,
+      "height": 14.6
+    }
+  },
+  {
+    "id": "huehnerei-statt-gaenseei",
+    "label": "Hühnerei statt Gänseei",
+    "title": "Sie greift nach dem Hühnerei und lässt das Gänseei fahren",
+    "original": "Naar het kippenei grijpen en het ganzenei laten lopen",
+    "content": "Jemand trifft unüberlegt eine schlechte Wahl.",
+    "scene": "Eine Frau greift nach einem Hühnerei, während ein Gänseei auf der Mauer liegen bleibt.",
+    "x": 93.18,
+    "y": 62.45,
+    "orientation": "left",
+    "crop": {
+      "x": 87.51,
+      "y": 56.45,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "im-eigenen-licht",
+    "label": "Im eigenen Licht",
+    "title": "Jemand steht in seinem eigenen Licht",
+    "original": "In zijn eigen licht staan",
+    "content": "Sich selbst im Weg stehen.",
+    "scene": "Ein Mann steht in einer dunklen Hütte vor einem Licht und wirft seinen eigenen Schatten.",
+    "x": 82.41,
+    "y": 66.14,
+    "orientation": "right",
+    "crop": {
+      "x": 76.19,
+      "y": 59.55,
+      "width": 12.44,
+      "height": 13.18
+    }
+  },
+  {
+    "id": "gegen-den-ofen-gaehnen",
+    "label": "Gegen den Ofen gähnen",
+    "title": "Vor einem Ofen gähnen",
+    "original": "Tegen een oven gapen",
+    "content": "Jemand will das Unmögliche erreichen.",
+    "scene": "Ein Mann steht mit offenem Mund vor einem großen Backofen und gähnt ihn an.",
+    "x": 93.47,
+    "y": 70.74,
+    "orientation": "left",
+    "crop": {
+      "x": 87.25,
+      "y": 64.15,
+      "width": 12.44,
+      "height": 13.18
+    }
+  },
+  {
+    "id": "maul-wie-eine-ofenklappe",
+    "label": "Maul wie eine Ofenklappe",
+    "title": "Er versucht das Maul weiter aufzureißen als eine Ofenklappe",
+    "original": "Tegen een oven gapen",
+    "content": "Jemand überschätzt seine Fähigkeiten.",
+    "scene": "Ein Mann reißt vor einem Backofen den Mund weit auf, als wolle er größer gähnen als die Ofenöffnung.",
+    "x": 93.47,
+    "y": 70.74,
+    "orientation": "left",
+    "crop": {
+      "x": 87.25,
+      "y": 64.15,
+      "width": 12.44,
+      "height": 13.18
+    }
+  },
+  {
+    "id": "jemanden-im-ofen-suchen",
+    "label": "Jemanden im Ofen suchen",
+    "title": "Niemand sucht den anderen im Ofen, wenn er ihn nicht selbst hineingesteckt hat",
+    "original": "Niemand zoekt de ander in de oven, als hij er zich niet zelf in verstopt heeft",
+    "content": "Nur wer selber schlecht ist, denkt auch schlecht über andere.",
+    "scene": "Ein Mann schaut mit offenem Mund in einen Backofen, als suche er dort jemanden.",
+    "x": 93.47,
+    "y": 70.74,
+    "orientation": "left",
+    "crop": {
+      "x": 87.25,
+      "y": 64.15,
+      "width": 12.44,
+      "height": 13.18
+    }
+  },
+  {
+    "id": "durch-den-korb-fallen",
+    "label": "Durch den Korb fallen",
+    "title": "Er fällt durch den Korb",
+    "original": "Door de mand vallen",
+    "content": "Jemand wird durchschaut.",
+    "scene": "Ein Mann fällt durch einen Korb, der unter einem Strohdach hängt, nur seine Beine schauen oben heraus.",
+    "x": 95.76,
+    "y": 56.36,
+    "orientation": "left",
+    "crop": {
+      "x": 85.11,
+      "y": 48.48,
+      "width": 14.89,
+      "height": 15.78
+    }
+  },
+  {
+    "id": "zwischen-himmel-und-erde",
+    "label": "Zwischen Himmel und Erde",
+    "title": "Er hängt zwischen Himmel und Erde",
+    "original": "Tussen hemel en aarde hangen",
+    "content": "Jemand befindet sich in einer misslichen Lage.",
+    "scene": "Ein Mann hängt in einem Korb unter einem Dach, zwischen Himmel und Erde.",
+    "x": 95.76,
+    "y": 56.36,
+    "orientation": "left",
+    "crop": {
+      "x": 85.11,
+      "y": 48.48,
+      "width": 14.89,
+      "height": 15.78
+    }
+  },
+  {
+    "id": "hund-im-topf",
+    "label": "Hund im Topf",
+    "title": "Den Hund im Topf finden",
+    "original": "De hond in de pot vinden",
+    "content": "Zu spät zum Essen kommen.",
+    "scene": "Im dunklen Innenraum des Wirtshauses, kaum zu erkennen. Davor hängt eine große Schere an der Hauswand.",
+    "x": 15.29,
+    "y": 58.33,
+    "orientation": "right",
+    "crop": {
+      "x": 9.35,
+      "y": 52.02,
+      "width": 11.9,
+      "height": 12.6
+    }
+  },
+  {
+    "id": "zwischen-zwei-stuehlen",
+    "label": "Zwischen zwei Stühlen",
+    "title": "Er sitzt zwischen zwei Stühlen",
+    "original": "Tussen twee stoelen in de as zitten",
+    "content": "Jemand kann keine Entscheidung treffen; jemand steht auf keiner Seite.",
+    "scene": "Im dunklen Wirtshaus sitzt ein Mann zwischen zwei umgefallenen Hockern auf dem Boden.",
+    "x": 11.83,
+    "y": 62.25,
+    "orientation": "right",
+    "crop": {
+      "x": 6.17,
+      "y": 56.25,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "die-schere-haengt-heraus",
+    "label": "Die Schere hängt heraus",
+    "title": "Da hängt die Schere heraus",
+    "original": "Daar hangt de schaar uit",
+    "content": "Beutelschneiderei.",
+    "scene": "An einem Stab vor dem Wirtshaus hängt eine große Schere.",
+    "x": 20.16,
+    "y": 59.25,
+    "orientation": "right",
+    "crop": {
+      "x": 14.5,
+      "y": 53.25,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "am-knochen-nagen",
+    "label": "Am Knochen nagen",
+    "title": "Am Knochen nagen",
+    "original": "Aan een been knagen",
+    "content": "Sich länger vergeblich um etwas bemühen.",
+    "scene": "Im Dunkel einer Türöffnung nagt ein Mann an einem Knochen.",
+    "x": 25.71,
+    "y": 56.6,
+    "orientation": "right",
+    "crop": {
+      "x": 20.05,
+      "y": 50.6,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "ungelegte-eier",
+    "label": "Ungelegte Eier",
+    "title": "Sich um ungelegte Eier kümmern",
+    "original": "De hennentaster",
+    "content": "Sich um etwas sorgen, was noch nicht eingetreten ist.",
+    "scene": "Ein Mann mit roter Mütze tastet ein Huhn ab, ob es ein Ei legen wird.",
+    "x": 30.55,
+    "y": 60.02,
+    "orientation": "right",
+    "crop": {
+      "x": 24.88,
+      "y": 54.02,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "licht-im-korb",
+    "label": "Licht im Korb",
+    "title": "Er trägt das Licht im Korb an den Tag",
+    "original": "Hij draagt de dag met manden uit",
+    "content": "Seine Zeit nutzlos vertun.",
+    "scene": "Ein Mann schüttet aus einem großen Korb Tageslicht aus.",
+    "x": 40.25,
+    "y": 63.08,
+    "orientation": "right",
+    "crop": {
+      "x": 33.35,
+      "y": 55.77,
+      "width": 13.78,
+      "height": 14.6
+    }
+  },
+  {
+    "id": "kerze-fuer-den-teufel",
+    "label": "Kerze für den Teufel",
+    "title": "Kerzen für den Teufel anzünden",
+    "original": "Een kaars voor de duivel branden",
+    "content": "Sich jedermann zum Freund machen.",
+    "scene": "Ein Mann hält einer Teufelsfigur in einem Zelt eine brennende Kerze hin.",
+    "x": 43.74,
+    "y": 54.26,
+    "orientation": "right",
+    "crop": {
+      "x": 37.52,
+      "y": 47.67,
+      "width": 12.44,
+      "height": 13.18
+    }
+  },
+  {
+    "id": "beichte-beim-teufel",
+    "label": "Beichte beim Teufel",
+    "title": "Beim Teufel zur Beichte gehen",
+    "original": "Bij de duivel te biecht gaan",
+    "content": "Geheimnisse an den Feind offenbaren.",
+    "scene": "Ein Mann kniet vor einem Teufel im Beichtstuhl und beichtet.",
+    "x": 49.5,
+    "y": 57.26,
+    "orientation": "right",
+    "crop": {
+      "x": 41.56,
+      "y": 48.85,
+      "width": 15.88,
+      "height": 16.83
+    }
+  },
+  {
+    "id": "der-fluesterer",
+    "label": "Der Flüsterer",
+    "title": "Der Flüsterer",
+    "original": "Een oorblazer",
+    "content": "Schlechtes über jemanden erzählen.",
+    "scene": "In einem Rundbogenfenster beugt sich ein Mann vor und flüstert. Davor sitzt eine Teufelsfigur unter einem Vordach.",
+    "x": 52.21,
+    "y": 51.73,
+    "orientation": "right",
+    "crop": {
+      "x": 46.55,
+      "y": 45.73,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "storch-und-fuchs",
+    "label": "Storch und Fuchs",
+    "title": "Storch und Fuchs haben einander zum Essen eingeladen",
+    "original": "De haan en de vos hebben elkaar te gast",
+    "content": "Was du nicht willst, dass man dir tut, das füg auch keinem anderen zu.",
+    "scene": "Ein Fuchs mit umgebundener Serviette sitzt am Tisch vor einem flachen Teller, daneben steht ein Storch.",
+    "x": 58.21,
+    "y": 54.9,
+    "orientation": "right",
+    "crop": {
+      "x": 52.27,
+      "y": 48.6,
+      "width": 11.9,
+      "height": 12.6
+    }
+  },
+  {
+    "id": "schoener-leerer-teller",
+    "label": "Schöner, leerer Teller",
+    "title": "Was nützt ein schöner Teller, wenn nichts drauf ist?",
+    "original": "Wat heb je aan een mooi bord als het leeg is?",
+    "content": "Körperliche Bedürfnisse stehen vor sinnlichen Bedürfnissen.",
+    "scene": "Auf einem gedeckten Tisch steht ein schöner, leerer Teller.",
+    "x": 57.84,
+    "y": 56.06,
+    "orientation": "right",
+    "crop": {
+      "x": 52.18,
+      "y": 50.06,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "in-der-kreide-stehen",
+    "label": "In der Kreide stehen",
+    "title": "Bei jemandem in der Kreide stehen",
+    "original": "Bij iemand in het krijt staan",
+    "content": "Jemandem etwas schuldig sein.",
+    "scene": "Ein Mann im braunen Kittel steht mit dem Rücken zum Betrachter an einer Mauer. Daneben sitzt ein Fuchs mit Serviette am Tisch.",
+    "x": 61.42,
+    "y": 51.42,
+    "orientation": "right",
+    "crop": {
+      "x": 55.75,
+      "y": 45.42,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "schaumschlaeger",
+    "label": "Schaumschläger",
+    "title": "Ein Schaumschläger sein",
+    "original": "Een schuimspaan zijn",
+    "content": "Ein Angeber sein.",
+    "scene": "An einer Mauer hängt ein Schaumlöffel. Daneben steht ein Mann im braunen Kittel.",
+    "x": 62.07,
+    "y": 57.5,
+    "orientation": "right",
+    "crop": {
+      "x": 56.41,
+      "y": 51.5,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "fleisch-am-spiess",
+    "label": "Fleisch am Spieß",
+    "title": "Das Fleisch am Spieß muss begossen werden",
+    "original": null,
+    "content": "Manche Dinge benötigen viel Aufmerksamkeit.",
+    "scene": "Ein Mann steht mit dem Rücken zum Betrachter am Feuer, vor ihm brät Fleisch am Spieß über einer Pfanne.",
+    "x": 64.21,
+    "y": 54.07,
+    "orientation": "right",
+    "crop": {
+      "x": 57.61,
+      "y": 47.08,
+      "width": 13.22,
+      "height": 14.0
+    }
+  },
+  {
+    "id": "fische-mit-den-haenden",
+    "label": "Fische mit den Händen",
+    "title": "Er fängt die Fische mit den Händen",
+    "original": "Hij vangt vissen met zijn handen",
+    "content": "Jemand profitiert von der Arbeit anderer.",
+    "scene": "Ein Mann in gelbem Wams beugt sich weit über das Wasser und greift mit bloßen Händen nach Fischen.",
+    "x": 68.5,
+    "y": 48.79,
+    "orientation": "right",
+    "crop": {
+      "x": 62.83,
+      "y": 42.79,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "spiess-nicht-drehen",
+    "label": "Spieß nicht drehen",
+    "title": "Mit ihm kann man den Spieß nicht drehen",
+    "original": "Met hem kan men geen spies draaien",
+    "content": "Man kann mit jemandem nicht zusammen arbeiten.",
+    "scene": "Ein Mann hockt neben einem Bratspieß über dem Feuer und sieht weg, statt ihn zu drehen.",
+    "x": 68.96,
+    "y": 58.66,
+    "orientation": "right",
+    "crop": {
+      "x": 63.29,
+      "y": 52.66,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "auf-gluehenden-kohlen",
+    "label": "Auf glühenden Kohlen",
+    "title": "Auf glühenden Kohlen sitzen",
+    "original": "Op hete kolen zitten",
+    "content": "Ungeduldig sein.",
+    "scene": "Ein Mann mit Helm sitzt auf glühenden Kohlen.",
+    "x": 72.55,
+    "y": 55.25,
+    "orientation": "right",
+    "crop": {
+      "x": 66.89,
+      "y": 49.25,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "verkehrte-welt",
+    "label": "Verkehrte Welt",
+    "title": "Verkehrte Welt",
+    "original": "De omgekeerde wereld",
+    "content": "Nichts ist wie es sein sollte.",
+    "scene": "Eine blaue Weltkugel steht verkehrt herum auf einem Brett an der Hauswand, das Kreuz zeigt nach unten.",
+    "x": 6.12,
+    "y": 43.24,
+    "orientation": "right",
+    "crop": {
+      "x": 0.46,
+      "y": 37.24,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "auf-die-welt-scheissen",
+    "label": "Auf die Welt scheißen",
+    "title": "Er scheißt auf die Welt",
+    "original": "Op de wereld schijten",
+    "content": "Die Welt verachten.",
+    "scene": "Ein Narr mit bunter Mütze hockt im Fenster, entblößt seinen Hintern und lässt ihn über einer Weltkugel hängen.",
+    "x": 7.13,
+    "y": 36.12,
+    "orientation": "right",
+    "crop": {
+      "x": 0.0,
+      "y": 27.77,
+      "width": 15.77,
+      "height": 16.7
+    }
+  },
+  {
+    "id": "narren-mit-besten-karten",
+    "label": "Narren mit besten Karten",
+    "title": "Die Narren bekommen die besten Karten",
+    "original": "De gekken krijgen de beste kaarten",
+    "content": "Das Glück ist mit den Dummen.",
+    "scene": "Ein Narr mit bunter Mütze beugt sich aus dem Fenster und greift nach Spielkarten.",
+    "x": 9.99,
+    "y": 32.96,
+    "orientation": "right",
+    "crop": {
+      "x": 4.33,
+      "y": 26.96,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "an-der-nase-fassen",
+    "label": "An der Nase fassen",
+    "title": "Sich gegenseitig an die Nase fassen",
+    "original": "Elkaar bij de neus nemen",
+    "content": "Sich gegenseitig zum Narren halten.",
+    "scene": "Zwei Männer im Fenster fassen sich gegenseitig an die Nase.",
+    "x": 14.29,
+    "y": 31.71,
+    "orientation": "right",
+    "crop": {
+      "x": 8.63,
+      "y": 25.71,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "die-wuerfel-sind-gefallen",
+    "label": "Die Würfel sind gefallen",
+    "title": "Die Würfel sind gefallen",
+    "original": "De teerling is geworpen",
+    "content": "Etwas ist entschieden.",
+    "scene": "Auf einem Fensterbrett liegen Würfel neben einem Stapel Spielkarten.",
+    "x": 15.05,
+    "y": 35.41,
+    "orientation": "right",
+    "crop": {
+      "x": 9.38,
+      "y": 29.41,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "wie-die-karten-fallen",
+    "label": "Wie die Karten fallen",
+    "title": "Es hängt davon ab, wie die Karten fallen",
+    "original": "Het is maar hoe de kaarten vallen",
+    "content": "Etwas hängt vom Schicksal ab.",
+    "scene": "Auf einem Vordach liegen verstreute Spielkarten.",
+    "x": 16.54,
+    "y": 42.95,
+    "orientation": "right",
+    "crop": {
+      "x": 10.88,
+      "y": 36.95,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "durchs-auge-der-schere",
+    "label": "Durchs Auge der Schere",
+    "title": "Etwas durch das Auge der Schere betrachten",
+    "original": "Iets door het oog van de schaar halen",
+    "content": "Sich anderer Leute Eigentum aneignen.",
+    "scene": "Auf die Hauswand ist blass eine Schere gemalt, über ihren gekreuzten Klingen schaut ein Auge heraus.",
+    "x": 21.33,
+    "y": 38.3,
+    "orientation": "right",
+    "crop": {
+      "x": 15.67,
+      "y": 32.3,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "ein-ei-im-nest",
+    "label": "Ein Ei im Nest",
+    "title": "Ein Ei im Nest lassen",
+    "original": "Een ei in het nest laten",
+    "content": "Einen Vorrat haben.",
+    "scene": "Unter einem Brett an der Hauswand liegt ein einzelnes Ei in einem Korbnest.",
+    "x": 28.13,
+    "y": 46.38,
+    "orientation": "right",
+    "crop": {
+      "x": 22.46,
+      "y": 40.38,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "hier-haengt-der-topf",
+    "label": "Hier hängt der Topf",
+    "title": "Hier hängt der Topf",
+    "original": "Daar hangt de po uit",
+    "content": "Etwas ist das Gegenteil von dem, was es sein sollte.",
+    "scene": "An der Hauswand unter einem Fenster hängt ein Topf.",
+    "x": 33.66,
+    "y": 44.01,
+    "orientation": "right",
+    "crop": {
+      "x": 28.0,
+      "y": 38.01,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "gegen-den-mond-pissen",
+    "label": "Gegen den Mond pissen",
+    "title": "Er pisst gegen den Mond",
+    "original": "Tegen de maan pissen",
+    "content": "Sich anstrengen, um etwas Unmögliches zu erreichen.",
+    "scene": "Ein Mann im Fenster stützt sich auf eine Stange, an der ein rotes Wirtshausschild mit einer Mondsichel hängt.",
+    "x": 37.41,
+    "y": 40.44,
+    "orientation": "right",
+    "crop": {
+      "x": 29.35,
+      "y": 31.9,
+      "width": 16.12,
+      "height": 17.08
+    }
+  },
+  {
+    "id": "lachen-mit-zahnweh",
+    "label": "Lachen mit Zahnweh",
+    "title": "Lachen wie ein Bauer, der Zahnschmerzen hat",
+    "original": "Lachen als een boer die kiespijn heeft",
+    "content": "Gezwungen lachen.",
+    "scene": "Ein Mann mit einem Tuch um den Kopf, wie bei Zahnschmerzen, schaut aus einem Fenster.",
+    "x": 34.78,
+    "y": 35.0,
+    "orientation": "right",
+    "crop": {
+      "x": 29.12,
+      "y": 29.0,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "ueber-den-loeffel-barbieren",
+    "label": "Über den Löffel barbieren",
+    "title": "Jemanden über den Löffel barbieren",
+    "original": "Ergens de gek mee scheren",
+    "content": "Mit jemandem Spott treiben.",
+    "scene": "Im Fenster rasiert ein Mann einen Narren mit einem Messer, ohne Schaum. Zwei Frauen schauen zu.",
+    "x": 43.79,
+    "y": 33.96,
+    "orientation": "right",
+    "crop": {
+      "x": 38.12,
+      "y": 27.96,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "hinter-dem-netz-fischen",
+    "label": "Hinter dem Netz fischen",
+    "title": "Hinter dem Netz fischen",
+    "original": "Achter het net vissen",
+    "content": "Eine Gelegenheit verpassen.",
+    "scene": "Ein Mann in einem Boot fischt hinter dem Netz, während die Fische davor schwimmen.",
+    "x": 60.92,
+    "y": 41.42,
+    "orientation": "right",
+    "crop": {
+      "x": 54.48,
+      "y": 34.6,
+      "width": 12.89,
+      "height": 13.65
+    }
+  },
+  {
+    "id": "grosse-fische-kleine-fische",
+    "label": "Große Fische, kleine Fische",
+    "title": "Die großen Fische fressen die kleinen",
+    "original": "De grote vissen eten de kleine",
+    "content": "Die Mächtigen bereichern sich auf Kosten der Schwachen.",
+    "scene": "Ein großer Fisch taucht aus dem Wasser auf und verschlingt einen kleineren.",
+    "x": 70.38,
+    "y": 44.55,
+    "orientation": "right",
+    "crop": {
+      "x": 64.71,
+      "y": 38.55,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "sonne-im-wasser",
+    "label": "Sonne im Wasser",
+    "title": "Jemand kann Sonne nicht im Wasser scheinen sehen",
+    "original": "De zon niet in het water kunnen zien schijnen",
+    "content": "Mißgünstig sein.",
+    "scene": "Ein Mann steht im Wasser und hält einen Fächer gegen die Sonne, die sich im Wasser spiegelt.",
+    "x": 79.37,
+    "y": 42.01,
+    "orientation": "right",
+    "crop": {
+      "x": 72.82,
+      "y": 35.08,
+      "width": 13.1,
+      "height": 13.88
+    }
+  },
+  {
+    "id": "gegen-den-strom",
+    "label": "Gegen den Strom",
+    "title": "Gegen den Strom schwimmen",
+    "original": "Tegen de stroom is het kwaad roeien (zwemmen)",
+    "content": "Gegen die allgemeine Meinung aufbegehren.",
+    "scene": "Ein Mann schwimmt mit ausgestreckten Armen gegen die Strömung.",
+    "x": 88.87,
+    "y": 39.12,
+    "orientation": "left",
+    "crop": {
+      "x": 83.21,
+      "y": 33.12,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "der-krug-bricht",
+    "label": "Der Krug bricht",
+    "title": "Der Krug geht solange zum Wasser, bis er bricht",
+    "original": "De kruik gaat zolang te water tot zij barst",
+    "content": "Alles hat ein Ende.",
+    "scene": "Unter einem Holzdach steht ein Krug auf dem Tisch, ein Mann beugt sich darüber.",
+    "x": 94.55,
+    "y": 37.38,
+    "orientation": "left",
+    "crop": {
+      "x": 88.67,
+      "y": 31.37,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "riemen-aus-fremdem-leder",
+    "label": "Riemen aus fremdem Leder",
+    "title": "Die breitesten Riemen werden aus dem Leder anderer Leute gemacht",
+    "original": "De breedste riemen worden uit andermans leer gesneden",
+    "content": "Es fällt leicht, das Geld eines anderen auszugeben.",
+    "scene": "Ein Mann schneidet unter einem Holzdach breite Riemen aus fremdem Leder.",
+    "x": 96.8,
+    "y": 40.08,
+    "orientation": "left",
+    "crop": {
+      "x": 88.67,
+      "y": 34.08,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "aal-am-schwanz",
+    "label": "Aal am Schwanz",
+    "title": "Den Aal am Schwanz packen",
+    "original": "Een aal bij de staart hebben",
+    "content": "Sich einer schwierigen Aufgabe annehmen.",
+    "scene": "Ein Mann hält einen langen Aal am Schwanz fest.",
+    "x": 89.28,
+    "y": 43.65,
+    "orientation": "left",
+    "crop": {
+      "x": 83.62,
+      "y": 37.65,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "durch-die-finger-schauen",
+    "label": "Durch die Finger schauen",
+    "title": "Er schaut durch die Finger",
+    "original": "Iets door de vingers zien",
+    "content": "Bei einem Vorteil schaut man nicht so genau hin, ob es mit rechten Dingen zugeht.",
+    "scene": "Ein Mann im Fenster hält sich die Hand vors Gesicht und schaut durch die Finger.",
+    "x": 7.8,
+    "y": 21.01,
+    "orientation": "right",
+    "crop": {
+      "x": 2.13,
+      "y": 15.01,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "da-haengt-das-messer",
+    "label": "Da hängt das Messer",
+    "title": "Da hängt das Messer",
+    "original": "Daar hangt het mes uit",
+    "content": "Jemanden herausfordern.",
+    "scene": "Unter einem Fenster hängt ein Messer an einer Schnur.",
+    "x": 8.53,
+    "y": 25.24,
+    "orientation": "right",
+    "crop": {
+      "x": 2.87,
+      "y": 19.24,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "da-stehen-holzschuhe",
+    "label": "Da stehen Holzschuhe",
+    "title": "Da stehen Holzschuhe",
+    "original": "Daar staan klompen",
+    "content": "Vergeblich warten.",
+    "scene": "Unter dem Dachvorsprung stehen ein Paar Holzschuhe auf einem Fensterbrett.",
+    "x": 12.46,
+    "y": 21.19,
+    "orientation": "right",
+    "crop": {
+      "x": 6.8,
+      "y": 15.19,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "loch-im-dach",
+    "label": "Loch im Dach",
+    "title": "Ein Loch im Dach haben",
+    "original": "Een gat in het dak krijgen",
+    "content": "Nicht sehr intelligent sein.",
+    "scene": "Im Ziegeldach klafft ein großes Loch.",
+    "x": 29.29,
+    "y": 28.78,
+    "orientation": "right",
+    "crop": {
+      "x": 23.62,
+      "y": 22.78,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "altes-dach",
+    "label": "Altes Dach",
+    "title": "An einem alten Dach muss viel repariert werden",
+    "original": "Aan een oud dak moet je veel herstellen",
+    "content": "Alte Dinge benötigen viel Wartung.",
+    "scene": "Ein altes Dach ist notdürftig mit Stroh und Ziegeln geflickt.",
+    "x": 33.05,
+    "y": 29.01,
+    "orientation": "right",
+    "crop": {
+      "x": 27.39,
+      "y": 23.01,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "latten-auf-dem-dach",
+    "label": "Latten auf dem Dach",
+    "title": "Jemand hat Latten auf dem Dach",
+    "original": "Men heeft daar latten op het dak",
+    "content": "Abgehört werden.",
+    "scene": "Am Dach fehlen Ziegel, sodass die bloßen Latten zu sehen sind.",
+    "x": 28.2,
+    "y": 37.44,
+    "orientation": "right",
+    "crop": {
+      "x": 21.86,
+      "y": 30.73,
+      "width": 12.67,
+      "height": 13.43
+    }
+  },
+  {
+    "id": "pfeil-hinterher",
+    "label": "Pfeil hinterher",
+    "title": "Einen Pfeil dem anderen nachsenden",
+    "original": "De ene pijl de andere nazenden",
+    "content": "Falsche Beharrlichkeit.",
+    "scene": "Ein Mann zielt mit einer Armbrust, auf dem Dach liegt schon ein Pfeil.",
+    "x": 30.54,
+    "y": 14.77,
+    "orientation": "right",
+    "crop": {
+      "x": 20.81,
+      "y": 4.47,
+      "width": 19.45,
+      "height": 20.6
+    }
+  },
+  {
+    "id": "pfeile-verschiessen",
+    "label": "Pfeile verschießen",
+    "title": "Seine Pfeile verschießen",
+    "original": "Zijn pijlen verschieten",
+    "content": "Zu schnell handeln.",
+    "scene": "Ein Mann schießt mit einer Armbrust auf ein Dach, auf dem bereits Pfeile liegen.",
+    "x": 30.54,
+    "y": 14.77,
+    "orientation": "right",
+    "crop": {
+      "x": 20.81,
+      "y": 4.47,
+      "width": 19.45,
+      "height": 20.6
+    }
+  },
+  {
+    "id": "zwei-narren-eine-kapuze",
+    "label": "Zwei Narren, eine Kapuze",
+    "title": "Zwei Narren unter einer Kapuze",
+    "original": "Twee zotten onder één kaproen",
+    "content": "Ein Narr kommt selten allein.",
+    "scene": "Im Fenster stecken zwei Narren unter einer gemeinsamen Kapuze.",
+    "x": 44.83,
+    "y": 33.44,
+    "orientation": "right",
+    "crop": {
+      "x": 39.17,
+      "y": 27.44,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "waechst-aus-dem-fenster",
+    "label": "Wächst aus dem Fenster",
+    "title": "Etwas wächst aus dem Fenster",
+    "original": "Uit het raam groeien",
+    "content": "Etwas lässt sich nicht geheim halten.",
+    "scene": "Aus einem Fenster wächst ein Busch hervor.",
+    "x": 48.29,
+    "y": 35.06,
+    "orientation": "right",
+    "crop": {
+      "x": 42.63,
+      "y": 29.06,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "am-pranger-spielen",
+    "label": "Am Pranger spielen",
+    "title": "Er spielt auf dem Pranger",
+    "original": "Hij speelt op de kaak",
+    "content": "Im Unrecht noch die Aufmerksamkeit auf sich lenken.",
+    "scene": "In einem kleinen Pavillon am Pranger spielt ein Mann Geige.",
+    "x": 50.04,
+    "y": 22.11,
+    "orientation": "right",
+    "crop": {
+      "x": 41.94,
+      "y": 13.53,
+      "width": 16.22,
+      "height": 17.18
+    }
+  },
+  {
+    "id": "vom-ochs-auf-den-esel",
+    "label": "Vom Ochs auf den Esel",
+    "title": "Vom Ochs auf den Esel fallen",
+    "original": "Van de os op de ezel springen",
+    "content": "Unvorteilhafte Geschäfte machen.",
+    "scene": "Ein Mann fällt kopfüber von einem Ochsen auf einen Esel.",
+    "x": 55.62,
+    "y": 28.0,
+    "orientation": "right",
+    "crop": {
+      "x": 49.96,
+      "y": 22.0,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "hintern-an-der-tuer",
+    "label": "Hintern an der Tür",
+    "title": "Er reibt den Hintern an der Tür",
+    "original": "Zijn gat aan de poort vegen",
+    "content": "Sich über etwas hinwegsetzen.",
+    "scene": "Ein Mann wischt sich den Hintern an einer Tür ab.",
+    "x": 61.88,
+    "y": 26.31,
+    "orientation": "right",
+    "crop": {
+      "x": 56.21,
+      "y": 20.31,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "sein-paeckchen-tragen",
+    "label": "Sein Päckchen tragen",
+    "title": "Sein Päckchen tragen",
+    "original": "Zijn last dragen",
+    "content": "Sein Schicksal tragen.",
+    "scene": "Ein Mann trägt ein großes Bündel auf dem Rücken.",
+    "x": 61.88,
+    "y": 26.31,
+    "orientation": "right",
+    "crop": {
+      "x": 56.21,
+      "y": 20.31,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "schultern-anspannen",
+    "label": "Schultern anspannen",
+    "title": "Die Schultern anspannen",
+    "original": "Zijn schouders eronder zetten",
+    "content": "Sich anstrengen.",
+    "scene": "Ein Mann stemmt sich mit den Schultern unter ein schweres Bündel.",
+    "x": 61.88,
+    "y": 26.31,
+    "orientation": "right",
+    "crop": {
+      "x": 56.21,
+      "y": 20.31,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "bettler-an-der-tuer",
+    "label": "Bettler an der Tür",
+    "title": "Der eine Bettler sieht den anderen nicht gerne an der Tür stehen",
+    "original": "De ene bedelaar ziet de ander niet graag voor de deur staan",
+    "content": "Sich vor der Konkurrenz fürchten.",
+    "scene": "Ein Bettler steht vor einer Tür und schaut missmutig auf einen zweiten Bettler.",
+    "x": 60.72,
+    "y": 27.6,
+    "orientation": "right",
+    "crop": {
+      "x": 55.05,
+      "y": 21.6,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "scheisshaus-ueber-dem-graben",
+    "label": "Scheißhaus über dem Graben",
+    "title": "Etwas hängt wie ein Scheißhaus über dem Graben",
+    "original": "Dat hangt als een schijthuis boven de gracht",
+    "content": "Etwas ist eine unzweideutige Angelegenheit.",
+    "scene": "Ein Abort ragt über den Graben, aus der Öffnung hängt ein nackter Hintern.",
+    "x": 67.63,
+    "y": 34.24,
+    "orientation": "right",
+    "crop": {
+      "x": 58.74,
+      "y": 24.82,
+      "width": 17.77,
+      "height": 18.82
+    }
+  },
+  {
+    "id": "loch-im-eichenbalken",
+    "label": "Loch im Eichenbalken",
+    "title": "Jeder kann durch einen Eichenbalken sehen, wenn er ein Loch hat",
+    "original": "Hij kan door een eiken plank zien als er een gat in zit",
+    "content": "Das Offensichtliche muss man nicht besonders betonen.",
+    "scene": "Neben dem Abort über dem Graben zeigt eine Hand durch ein Loch in der Bretterwand.",
+    "x": 65.38,
+    "y": 29.71,
+    "orientation": "right",
+    "crop": {
+      "x": 59.72,
+      "y": 23.71,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "durch-dasselbe-loch",
+    "label": "Durch dasselbe Loch",
+    "title": "Zwei scheißen durch dasselbe Loch",
+    "original": "Uit hetzelfde gat schijten",
+    "content": "Zwei sind unzertrennliche Kameraden.",
+    "scene": "Im Abort über dem Graben sitzen zwei Männer nebeneinander, ihre Hintern schauen heraus.",
+    "x": 67.79,
+    "y": 31.25,
+    "orientation": "right",
+    "crop": {
+      "x": 62.13,
+      "y": 25.25,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "geld-ins-wasser",
+    "label": "Geld ins Wasser",
+    "title": "Er wirft sein Geld ins Wasser",
+    "original": "Je geld in het water gooien",
+    "content": "Sein Geld unnütz vergeuden.",
+    "scene": "Ein vornehmer Mann in rotem Mantel wirft Münzen ins Wasser.",
+    "x": 73.29,
+    "y": 34.14,
+    "orientation": "right",
+    "crop": {
+      "x": 66.29,
+      "y": 26.72,
+      "width": 14.0,
+      "height": 14.82
+    }
+  },
+  {
+    "id": "schlechte-mauer",
+    "label": "Schlechte Mauer",
+    "title": "Eine schlechte Mauer ist schnell eingerissen",
+    "original": "Een morse muur is snel afgebroken",
+    "content": "Etwas, das schlecht gebaut ist, geht auch schnell kaputt.",
+    "scene": "Eine verfallene Mauer ist halb eingestürzt.",
+    "x": 77.3,
+    "y": 28.11,
+    "orientation": "right",
+    "crop": {
+      "x": 71.63,
+      "y": 22.11,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "kappe-in-die-hecke",
+    "label": "Kappe in die Hecke",
+    "title": "Die Kappe in die Hecke hängen",
+    "original": "De kap aan de haag hangen",
+    "content": "Einen Beruf aufgeben; eine Sache beenden.",
+    "scene": "Ein Mönch hängt seine Kutte in eine Hecke.",
+    "x": 86.63,
+    "y": 32.9,
+    "orientation": "left",
+    "crop": {
+      "x": 80.97,
+      "y": 26.9,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "den-baeren-tanzen-sehen",
+    "label": "Den Bären tanzen sehen",
+    "title": "Jemand sieht den Bären tanzen",
+    "original": "De beren zien dansen",
+    "content": "Hunger haben.",
+    "scene": "Ein Mann stützt sich auf einen Stock und sieht zwei aufrecht stehenden Bären zu.",
+    "x": 92.12,
+    "y": 24.6,
+    "orientation": "left",
+    "crop": {
+      "x": 86.46,
+      "y": 18.6,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "wilde-baeren",
+    "label": "Wilde Bären",
+    "title": "Wilde Bären verweilen gerne bei Artgenossen",
+    "original": "Wilde beren vertoeven graag bij soortgenoten",
+    "content": "Gleich zu gleich gesellt sich gern.",
+    "scene": "Zwei Bären stehen dicht beieinander auf einer Wiese.",
+    "x": 92.12,
+    "y": 24.6,
+    "orientation": "left",
+    "crop": {
+      "x": 86.46,
+      "y": 18.6,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "den-besen-ausstrecken",
+    "label": "Den Besen ausstrecken",
+    "title": "Den Besen ausstrecken",
+    "original": "De bezem uitsteken",
+    "content": "Wenn der Chef nicht da ist, machen die Angestellten, was sie wollen.",
+    "scene": "Aus einer Dachluke ragt ein Besen.",
+    "x": 10.17,
+    "y": 8.71,
+    "orientation": "right",
+    "crop": {
+      "x": 4.51,
+      "y": 2.71,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "unter-dem-besen-getraut",
+    "label": "Unter dem Besen getraut",
+    "title": "Unter dem Besen getraut sein",
+    "original": "Onder de bezem getrouwd zijn",
+    "content": "Unverheiratet zusammen leben.",
+    "scene": "Ein Paar sitzt in einer Dachluke, über ihnen ragt ein Besen aus dem Dach.",
+    "x": 10.97,
+    "y": 10.22,
+    "orientation": "right",
+    "crop": {
+      "x": 5.3,
+      "y": 4.23,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "dach-mit-fladen",
+    "label": "Dach mit Fladen",
+    "title": "Da ist das Dach mit Fladen gedeckt",
+    "original": "Daar zijn de daken met vlaaien bedekt",
+    "content": "Im Überfluss leben.",
+    "scene": "Das Dach ist mit runden Fladen gedeckt.",
+    "x": 20.42,
+    "y": 12.88,
+    "orientation": "right",
+    "crop": {
+      "x": 10.81,
+      "y": 2.7,
+      "width": 19.21,
+      "height": 20.35
+    }
+  },
+  {
+    "id": "offenes-gatter",
+    "label": "Offenes Gatter",
+    "title": "Wenn das Gatter offen ist, laufen die Schweine ins Korn",
+    "original": "Zodra het hek van de dam is, lopen de varkens in het koren",
+    "content": "Ohne Aufsicht geht alles drunter und drüber.",
+    "scene": "Durch ein offenes Gatter laufen Schweine ins Kornfeld, ein Mann rennt hinterher.",
+    "x": 42.25,
+    "y": 11.66,
+    "orientation": "right",
+    "crop": {
+      "x": 35.33,
+      "y": 4.34,
+      "width": 13.83,
+      "height": 14.64
+    }
+  },
+  {
+    "id": "korn-und-speck",
+    "label": "Korn und Speck",
+    "title": "Was der Bauer an Korn verliert, zahlt er an Speck zurück",
+    "original": "Wat de boer aan het koren verliest, zal hij aan het spek wel terugvinden",
+    "content": "Wenn jemand etwas verliert, wird ein anderer gewinnen.",
+    "scene": "Schweine fressen im Kornfeld, ein Bauer rennt herbei.",
+    "x": 42.25,
+    "y": 11.66,
+    "orientation": "right",
+    "crop": {
+      "x": 35.33,
+      "y": 4.34,
+      "width": 13.83,
+      "height": 14.64
+    }
+  },
+  {
+    "id": "feuer-im-hintern",
+    "label": "Feuer im Hintern",
+    "title": "Er geht, als wenn er Feuer im Hintern hat",
+    "original": "Hij loopt alsof hij het vuur in zijn aars heeft",
+    "content": "Schnell laufen.",
+    "scene": "Ein Mann rennt über ein Feld, aus seinem Hintern schlagen Flammen.",
+    "x": 47.65,
+    "y": 11.01,
+    "orientation": "right",
+    "crop": {
+      "x": 41.99,
+      "y": 5.01,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "feuer-fressen",
+    "label": "Feuer fressen",
+    "title": "Wer Feuer frisst, scheißt Funken",
+    "original": "Wie vuur eet, schijt vonken",
+    "content": "Wer Gefährliches unternimmt, braucht sich über die Folgen nicht zu wundern.",
+    "scene": "Ein rennender Mann zieht eine Feuerspur hinter sich her.",
+    "x": 47.65,
+    "y": 11.01,
+    "orientation": "right",
+    "crop": {
+      "x": 41.99,
+      "y": 5.01,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "maentelchen-nach-dem-wind",
+    "label": "Mäntelchen nach dem Wind",
+    "title": "Sein Mäntelchen nach dem Wind hängen",
+    "original": "Zijn huik naar de wind hangen",
+    "content": "Seine Meinung der Situation anpassen.",
+    "scene": "Ein Mann auf einer Mauer hält seinen schwarzen Mantel in den Wind.",
+    "x": 54.04,
+    "y": 7.36,
+    "orientation": "right",
+    "crop": {
+      "x": 48.31,
+      "y": 1.3,
+      "width": 11.45,
+      "height": 12.12
+    }
+  },
+  {
+    "id": "ring-an-der-tuer-kuessen",
+    "label": "Ring an der Tür küssen",
+    "title": "Er küsst den Ring an der Tür",
+    "original": "Hij kust het ringetje van de deur",
+    "content": "Übermäßig unterwürfig sein.",
+    "scene": "Ein Mann küsst den Türring einer großen Holztür.",
+    "x": 59.87,
+    "y": 24.89,
+    "orientation": "right",
+    "crop": {
+      "x": 54.2,
+      "y": 18.89,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "dem-storch-nachschauen",
+    "label": "Dem Storch nachschauen",
+    "title": "Sie schaut dem Storch nach",
+    "original": "De ooievaar nakijken",
+    "content": "Seine Zeit vertun.",
+    "scene": "Eine Frau schaut aus dem Fenster einem fliegenden Storch nach.",
+    "x": 64.37,
+    "y": 14.17,
+    "orientation": "right",
+    "crop": {
+      "x": 58.71,
+      "y": 8.18,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "an-den-federn-erkennen",
+    "label": "An den Federn erkennen",
+    "title": "An den Federn erkennt man den Vogel",
+    "original": "Aan de veren kent men de vogel",
+    "content": "An der Kleidung erkennt man den Charakter; Kinder ähneln ihren Eltern.",
+    "scene": "Ein Storch mit weißen Federn fliegt an einer Mauer vorbei, eine Frau schaut ihm nach.",
+    "x": 64.37,
+    "y": 14.17,
+    "orientation": "right",
+    "crop": {
+      "x": 58.71,
+      "y": 8.18,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "federn-in-den-wind",
+    "label": "Federn in den Wind",
+    "title": "Die Federn in den Wind schütten",
+    "original": "Pluimen in de wind waaien",
+    "content": "Plan- und erfolglos arbeiten.",
+    "scene": "Ein Mann auf einer Mauer schüttet einen Sack Federn in den Wind.",
+    "x": 63.33,
+    "y": 4.35,
+    "orientation": "right",
+    "crop": {
+      "x": 57.67,
+      "y": 0.0,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "zwei-fliegen-eine-klappe",
+    "label": "Zwei Fliegen, eine Klappe",
+    "title": "Zwei Fliegen mit einer Klappe schlagen",
+    "original": "Twee vliegen in één klap slaan",
+    "content": "Zwei Aufgaben mit einer einzigen Maßnahme erledigen.",
+    "scene": "Ein Mann beugt sich aus einem Turmfenster und schlägt mit einer Klappe nach Fliegen.",
+    "x": 67.21,
+    "y": 20.72,
+    "orientation": "right",
+    "crop": {
+      "x": 61.54,
+      "y": 14.72,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "am-fremden-feuer-waermen",
+    "label": "Am fremden Feuer wärmen",
+    "title": "Ihm ist gleich, wessen Haus brennt, wenn er sich nur am Feuer erwärmen kann",
+    "original": "Hij geeft er niet om wiens huis in brand staat, als hij zich maar aan de gloed kan warmen",
+    "content": "Jede Gelegenheit für seinen Vorteil nutzen.",
+    "scene": "Ein Mann wärmt sich an einem brennenden Haus.",
+    "x": 72.09,
+    "y": 13.71,
+    "orientation": "right",
+    "crop": {
+      "x": 64.81,
+      "y": 6.0,
+      "width": 14.56,
+      "height": 15.43
+    }
+  },
+  {
+    "id": "klotz-hinter-sich-her",
+    "label": "Klotz hinter sich her",
+    "title": "Er schleift einen Klotz hinter sich her",
+    "original": "De bok slepen",
+    "content": "Sich für eine verlorene oder unnütze Sache abrackern.",
+    "scene": "Ein Mann zieht an einem Seil einen schweren Holzklotz hinter sich her.",
+    "x": 78.05,
+    "y": 17.55,
+    "orientation": "right",
+    "crop": {
+      "x": 72.38,
+      "y": 11.55,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "laufende-alte-frau",
+    "label": "Laufende alte Frau",
+    "title": "Im Notfall laufen selbst alte Frauen",
+    "original": "Nood doet zelfs oude vrouwen rennen",
+    "content": "Unerwartete Situationen können überraschende Kräfte freisetzen.",
+    "scene": "Eine alte Frau in rotem Rock rennt, Hunde laufen neben ihr her.",
+    "x": 77.63,
+    "y": 11.12,
+    "orientation": "right",
+    "crop": {
+      "x": 71.97,
+      "y": 5.12,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "rossaepfel-und-feigen",
+    "label": "Rossäpfel und Feigen",
+    "title": "Rossäpfel sind keine Feigen",
+    "original": "Paardenkeutels zijn geen vijgen",
+    "content": "Man soll sich nichts weismachen lassen.",
+    "scene": "Ein Mann hält einem Pferd einen Korb unter den Schwanz und fängt die Rossäpfel auf.",
+    "x": 84.78,
+    "y": 16.76,
+    "orientation": "left",
+    "crop": {
+      "x": 79.12,
+      "y": 10.76,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "blinde-fuehren-blinde",
+    "label": "Blinde führen Blinde",
+    "title": "Wenn ein Blinder den anderen führt, fallen beide in den Graben",
+    "original": "Als de ene blinde de ander leidt, vallen ze beiden in de gracht",
+    "content": "Wenn ein Unwissender den anderen führt, gibt es ein Unglück.",
+    "scene": "Drei Blinde gehen hintereinander über einen Hügel, einer führt die anderen.",
+    "x": 83.13,
+    "y": 9.81,
+    "orientation": "left",
+    "crop": {
+      "x": 77.47,
+      "y": 3.81,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "kirche-und-turm",
+    "label": "Kirche und Turm",
+    "title": "Die Reise ist noch nicht zu End, wenn man Kirch und Turm erkennt",
+    "original": "De reis is nog niet ten einde als men kerk en toren herkent",
+    "content": "Das Ziel einer Unternehmung wird erst mit Abschluss des Erfolgs erreicht.",
+    "scene": "In der Ferne sind Kirche und Turm zu sehen, die Reisenden sind noch unterwegs.",
+    "x": 86.47,
+    "y": 9.71,
+    "orientation": "left",
+    "crop": {
+      "x": 80.8,
+      "y": 3.71,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "fein-gesponnen",
+    "label": "Fein gesponnen",
+    "title": "Nichts ist so fein gesponnen, dass die Sonne es nicht sichtbar macht",
+    "original": "Niemand zo fijn iets spon of het kwam aan het licht der zon",
+    "content": "Nichts kann für immer verborgen bleiben.",
+    "scene": "Die Sonne scheint hell über dem Meer.",
+    "x": 89.25,
+    "y": 3.77,
+    "orientation": "left",
+    "crop": {
+      "x": 81.91,
+      "y": 0.0,
+      "width": 14.68,
+      "height": 15.54
+    }
+  },
+  {
+    "id": "auge-im-segel",
+    "label": "Auge im Segel",
+    "title": "Ein Auge im Segel haben",
+    "original": "Een oogje in het zeil houden",
+    "content": "Gut achtgeben.",
+    "scene": "In einem Segelboot sitzt ein Mann, auf das Segel ist ein Auge gemalt.",
+    "x": 93.8,
+    "y": 13.11,
+    "orientation": "left",
+    "crop": {
+      "x": 88.13,
+      "y": 7.11,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "vor-dem-wind-segeln",
+    "label": "Vor dem Wind segeln",
+    "title": "Vor dem Wind segeln",
+    "original": "Voor de wind is het goed zeilen",
+    "content": "Unter günstigen Umständen erzielt man leicht Erfolge.",
+    "scene": "Ein Segelboot fährt mit vollem Wind übers Wasser.",
+    "x": 93.8,
+    "y": 13.11,
+    "orientation": "left",
+    "crop": {
+      "x": 88.13,
+      "y": 7.11,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "barfuessige-gaense",
+    "label": "Barfüßige Gänse",
+    "title": "Wer weiß, warum die Gänse barfuß gehen?",
+    "original": "Wie weet waarom de ganzen blootsvoets gaan?",
+    "content": "Alles hat seinen Grund, auch wenn er nicht sofort ersichtlich ist.",
+    "scene": "Am Ufer sitzt ein Mann, stützt den Kopf in die Hand und grübelt über eine Schar barfüßiger Gänse.",
+    "x": 96.47,
+    "y": 19.24,
+    "orientation": "left",
+    "crop": {
+      "x": 88.67,
+      "y": 13.24,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "gaense-gaense-sein-lassen",
+    "label": "Gänse Gänse sein lassen",
+    "title": "Ich bin zum Gänsehüten nicht berufen, so lass ich Gänse Gänse sein",
+    "original": "Als ik ze niet hoef te hoeden, laat ik de ganzen ganzen zijn",
+    "content": "Sich nicht in die Angelegenheiten anderer einmischen, wenn man nicht muss.",
+    "scene": "Ein Mann sitzt teilnahmslos am Ufer und lässt eine Schar Gänse laufen, wie sie wollen.",
+    "x": 96.47,
+    "y": 19.24,
+    "orientation": "left",
+    "crop": {
+      "x": 88.67,
+      "y": 13.24,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "wo-aas-ist",
+    "label": "Wo Aas ist",
+    "title": "Wo Aas ist, fliegen Krähen",
+    "original": "Waar aas is vliegen kraaien",
+    "content": "Wo es etwas zu holen gibt, kommen viele Menschen zusammen.",
+    "scene": "Am Galgen am Ufer kreisen Krähen über einem Aas.",
+    "x": 99.21,
+    "y": 12.12,
+    "orientation": "left",
+    "crop": {
+      "x": 88.67,
+      "y": 6.12,
+      "width": 11.33,
+      "height": 12.0
+    }
+  },
+  {
+    "id": "auf-den-galgen-scheissen",
+    "label": "Auf den Galgen scheißen",
+    "title": "Er scheißt auf den Galgen",
+    "original": "Op de galg schijten",
+    "content": "Sich vor keiner Strafe fürchten.",
+    "scene": "Am Ufer hockt ein Mann unter dem Galgen und erleichtert sich.",
+    "x": 97.92,
+    "y": 10.66,
+    "orientation": "left",
+    "crop": {
+      "x": 88.67,
+      "y": 4.66,
+      "width": 11.33,
+      "height": 12.0
+    }
+  }
+]

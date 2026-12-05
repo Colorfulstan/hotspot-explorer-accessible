@@ -23,5 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 
+# temporary files for organisation
 docs-internal
 .eslintcache
+
+# Data-prep downloads (painting, Commons thumbnails)
+.cache
+__pycache__
