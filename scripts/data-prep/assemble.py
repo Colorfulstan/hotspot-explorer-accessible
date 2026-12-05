@@ -1,7 +1,8 @@
 """Step 3: build src/data/proverbs.json, the demo selection and the detail crops in public/proverbs.
 
 Inputs: sources/de_rows.json (texts from Wikipedia), sources/matches.json (positions), labels.py and scenes.py
-(own texts). Run with --images to (re)write the crops; without it only the JSON files are written.
+(own texts). Run with --images to (re)write the crops and the full painting in public/painting; without it only
+the JSON files are written.
 """
 
 import re
@@ -24,6 +25,8 @@ DEMO_ROWS = [129, 1, 109, 113, 42, 52, 9]
 
 CROP_W, CROP_H = 640, 480  # painting px, 4:3; a proverb covers ~350 px, so 640 is the most it gives without upscaling
 WIDTHS = (320, 480, 640)
+# Full painting for the explorer: up to 1280 CSS px layout width at 2x density
+PAINTING_WIDTHS = (640, 960, 1280, 1920, 2560)
 # Label orientation: "left" when the label would run past 98 % of the width. Estimate: ~7.7 px per character
 # at 14 px font on a 1024 px wide painting, plus a gap between dot and label.
 LABEL_PCT_PER_CHAR = 0.75
@@ -96,6 +99,13 @@ def main() -> None:
             for w in WIDTHS:
                 resized = crop.resize((w, round(w * CROP_H / CROP_W)), Image.LANCZOS)
                 resized.save(out_dir / f"{entry['id']}-{w}.webp", quality=78, method=6)
+
+    if with_images:
+        painting_dir = REPO / "public" / "painting"
+        painting_dir.mkdir(parents=True, exist_ok=True)
+        for w in PAINTING_WIDTHS:
+            resized = master.resize((w, round(w * height / width)), Image.LANCZOS)
+            resized.save(painting_dir / f"painting-{w}.webp", quality=78, method=6)
 
     write_json(REPO / "src" / "data" / "proverbs.json", proverbs)
     write_json(REPO / "src" / "data" / "proverbs.demo.json", [by_row[i] for i in DEMO_ROWS])

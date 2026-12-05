@@ -1,6 +1,6 @@
 # Datenaufbereitung
 
-Erzeugt `src/data/proverbs.json`, `src/data/proverbs.demo.json` und die Ausschnitte in `public/proverbs/`. Die Ergebnisse liegen im Repository. Die Skripte braucht man nur, um sie neu zu erzeugen.
+Erzeugt `src/data/proverbs.json`, `src/data/proverbs.demo.json` die Ausschnitte in `public/proverbs/` und das ganze Gemälde in `public/painting/`. Die Ergebnisse liegen im Repository. Die Skripte braucht man nur, um sie neu zu erzeugen.
 
 ```powershell
 pip install -r scripts/data-prep/requirements.txt
@@ -24,3 +24,5 @@ Für geänderte Texte oder Bildgrößen reicht Schritt 3. Er lädt nur das Gemä
 ## Vorgehen
 
 Zu fast jedem Sprichwort gibt es auf Wikimedia Commons einen Detailausschnitt (`NP-*.jpg`). `match.py` sucht ihn per normierter Kreuzkorrelation in mehreren Größen im Gemälde. Der Mittelpunkt des Treffers wird zum Hotspot. Der Bildausschnitt für die Detail-Ansicht ist 640 × 480 px um diesen Punkt, mindestens so groß wie der Treffer. Mehr Auflösung gibt das Gemälde (5649 × 4000 px) für eine einzelne Szene nicht her.
+
+Das ganze Gemälde für den Explorer entsteht in den Breiten 640, 960, 1280, 1920 und 2560 px (`PAINTING_WIDTHS`). 2560 deckt eine Layoutbreite von 1280 CSS px bei doppelter Pixeldichte ab. Das Seitenverhältnis ist 5649 : 4000.
