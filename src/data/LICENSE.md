@@ -1,6 +1,6 @@
 # Lizenz der Daten in diesem Ordner
 
-Der Code dieses Repositorys steht unter seiner eigenen Lizenz. Die Daten in `src/data/` stehen unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de).
+Der Code dieses Repositorys steht unter der [MIT-Lizenz](../../LICENSE). Die Daten in `src/data/` stehen unter [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.de).
 
 ## Quellen
 
