@@ -32,6 +32,21 @@ Default.test(
   },
 );
 
+// userEvent.click reaches an element even when something covers it, so check what a real pointer would hit
+Default.test(
+  "keeps the close button on top of the dialog content",
+  async ({ canvas, userEvent }) => {
+    await userEvent.click(canvas.getByRole("button", { name: title }));
+    const dialog = await canvas.findByRole("dialog", { name: title });
+    const close = within(dialog).getByRole("button", { name: "Schließen" });
+
+    const { x, y, width, height } = close.getBoundingClientRect();
+    const hit = document.elementFromPoint(x + width / 2, y + height / 2);
+
+    await expect(close.contains(hit)).toBe(true);
+  },
+);
+
 Default.test(
   "returns focus to the hotspot after closing with the button",
   async ({ canvas, userEvent }) => {

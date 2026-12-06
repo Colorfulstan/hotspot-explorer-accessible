@@ -35,7 +35,7 @@ const positioningStyle = computed(() => {
     >
       <div class="relative flex">
         <button
-          class="absolute top-0 right-0 size-10 cursor-pointer bg-white/60 outline-white hover:outline-3"
+          class="absolute top-0 right-0 z-10 size-10 cursor-pointer bg-white/60 outline-white hover:outline-3"
           type="button"
           command="close"
           :commandfor="proverb.id"
