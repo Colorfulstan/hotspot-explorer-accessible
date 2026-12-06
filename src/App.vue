@@ -9,7 +9,7 @@ import HotspotExplorer from "./components/HotspotExplorer.vue";
         Die niederländischen Sprichwörter von Pieter Bruegel (1559)
       </h1>
     </header>
-    <main class="w-full">
+    <main class="max-sm:w-full">
       <HotspotExplorer />
     </main>
     <footer class="max-w-7xl p-8">
@@ -31,9 +31,7 @@ import HotspotExplorer from "./components/HotspotExplorer.vue";
           href="https://de.wikipedia.org/w/index.php?title=Die_niederl%C3%A4ndischen_Sprichw%C3%B6rter&amp;action=history"
           >Autoren auf Wikipedia</a
         >), lizenziert unter
-        <a
-          href="https://creativecommons.org/licenses/by-sa/4.0/deed.de"
-          hreflang="en"
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de"
           >CC BY-SA 4.0</a
         >, Satzzeichen teils angepasst. Bildbeschreibungen: eigene Texte.
       </p>

@@ -28,18 +28,24 @@ const positioningStyle = computed(() => {
       :commandfor="proverb.id"
       class="size-6 cursor-pointer rounded-full bg-red-700/30 ring-4 ring-black outline-2 outline-white hover:bg-red-700 focus:bg-red-700 focus:ring-white focus:outline-black"
     />
-    <dialog :id="proverb.id" class="m-auto backdrop:backdrop-blur-sm">
+    <dialog
+      :id="proverb.id"
+      class="m-auto backdrop:backdrop-blur-sm"
+      :aria-label="proverb.title"
+    >
       <div class="relative flex">
-        <HotspotContent :proverb is-embedded />
         <button
-          aria-label="Close"
           class="absolute top-0 right-0 size-10 cursor-pointer bg-white/60 outline-white hover:outline-3"
           type="button"
           command="close"
           :commandfor="proverb.id"
         >
-          <span class="not-sr-only text-3xl font-bold text-black">X</span>
+          <span aria-hidden="true" class="text-3xl font-bold text-black"
+            >X</span
+          >
+          <span class="sr-only">Schließen</span>
         </button>
+        <HotspotContent :proverb is-embedded />
       </div>
     </dialog>
   </li>

@@ -31,9 +31,10 @@ const base = import.meta.env.BASE_URL;
       class="mb-4"
     />
     <div class="top-0 left-0 w-full bg-white/80 px-8 pb-4 text-lg">
-      <h2 v-if="isEmbedded">{{ proverb.title }}</h2>
-      <hr v-if="isEmbedded" class="my-2" />
-      <h3>{{ proverb.original || "" }}</h3>
+      <h2 v-if="isEmbedded" class="mb-2 border-b border-gray-300 pb-2">
+        {{ proverb.title }}
+      </h2>
+      <p v-if="proverb.original" lang="nl">{{ proverb.original }}</p>
     </div>
     <div class="bottom-0 left-0 m-0 w-full bg-white/90 px-8 pb-12">
       {{ proverb.content }}

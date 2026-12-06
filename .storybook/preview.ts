@@ -4,6 +4,9 @@ import addonDocs from "@storybook/addon-docs";
 import { viewports } from "./viewports";
 import "../src/style.css";
 
+// Storybook's preview page says lang="en"; match index.html so screen readers and axe treat stories as German
+document.documentElement.lang = "de";
+
 export default definePreview({
   addons: [addonA11y(), addonDocs()],
   parameters: {
