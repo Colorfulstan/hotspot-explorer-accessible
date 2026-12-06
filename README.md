@@ -2,6 +2,8 @@
 
 Ein Gemälde mit anklickbaren Punkten: Pieter Bruegels _Die niederländischen Sprichwörter_ (1559). Jeder Punkt öffnet das Sprichwort mit Bildausschnitt, niederländischem Original und Bedeutung. Die Komponente ist mit Maus, Touch, Tastatur und Screenreader bedienbar.
 
+**Demo:** [colorfulstan.github.io/hotspot-explorer-accessible](https://colorfulstan.github.io/hotspot-explorer-accessible/)
+
 ## Ziel
 
 Ziel dieser Demo ist es, Barrierefreiheit praktisch zu üben und fehlendes Wissen zu füllen. Gebaut ohne UI-Bibliothek, damit die Barrierefreiheit selbst umgesetzt ist und nicht aus einer Bibliothek kommt.
@@ -50,7 +52,7 @@ pnpm storybook         # Storybook auf Port 6006
 pnpm build             # Typprüfung und Build
 ```
 
-Vor jedem Commit laufen ESLint, Prettier und die betroffenen Tests (Husky und lint-staged).
+Vor jedem Commit laufen ESLint, Prettier und die betroffenen Tests (Husky und lint-staged). Jeder Push auf `main` testet, baut und veröffentlicht die Demo auf GitHub Pages; schlägt ein Test fehl, wird nichts veröffentlicht.
 
 ## Daten
 
@@ -73,6 +75,7 @@ Dieses Projekt ist eine Übung, an der ich Gelerntes zeige. Teile davon hat Clau
 | Typen | `IProverb` und `ICrop` in `src/composables/useProverbs.ts` aus den Daten abgeleitet, Doku-Kommentare zu allen Feldern | Auftrag erteilt, Ergebnis abgenommen |
 | Storybook | Storybook 11 mit `@storybook/addon-a11y` eingerichtet, Viewports für die Breakpoints und 400 % Zoom, axe auf WCAG 2.2 AA eingestellt, Stories für `HotspotExplorer` | Stories und Viewports vorgegeben, Einrichtung abgenommen |
 | Barrierefreiheit und Tests | Seite gegen WCAG 2.2 AA geprüft (axe und manuell), Befunde erklärt; `@storybook/addon-vitest` eingerichtet, Tests für Dialog, Fokus und kleine Screens geschrieben und geprüft, ob sie die zurückgeholten Fehler finden | Befunde selbst behoben, Tests in Auftrag gegeben |
+| Deployment | Workflow für GitHub Pages geschrieben (Tests vor dem Build, Rechte nur im Deploy-Job, Actions auf Commit-SHAs festgelegt), Pages eingeschaltet | Vereinfachung beauftragt, Umsetzung freigegeben |
 | README | Entwurf aus Code, TODO-Liste und Prüfergebnissen geschrieben | Auftrag erteilt, Inhalt geprüft |
 | Lizenz | `src/data/LICENSE.md` geschrieben, MIT-Lizenz für den Code angelegt | Lizenzmodell entschieden |
 | Projektregeln | `CLAUDE.md` mit den Regeln für die Zusammenarbeit angelegt | Regeln vorgegeben |
