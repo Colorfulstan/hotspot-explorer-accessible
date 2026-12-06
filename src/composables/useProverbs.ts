@@ -36,9 +36,7 @@ export interface IProverb {
 
 import data from "../data/proverbs.demo.json";
 export function useProverbs() {
-  const dataSorted = data as IProverb[];
-  // TODO: sorting function
-
+  const dataSorted = (data as IProverb[]).sort((a, b) => a.y - b.y);
   return {
     proverbs: dataSorted,
   };
