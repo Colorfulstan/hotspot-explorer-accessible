@@ -11,9 +11,13 @@ const base = import.meta.env.BASE_URL;
 
 <template>
   <component
-    :is="isEmbedded ? 'div' : 'li'"
+    :is="isEmbedded ? 'div' : 'details'"
     class="group relative overflow-hidden border-b border-gray-300"
   >
+    <summary v-if="!isEmbedded" class="cursor-pointer p-4">
+      {{ proverb.title }}
+    </summary>
+
     <img
       :src="`${base}proverbs/${proverb.id}-480.webp`"
       :srcset="
@@ -27,8 +31,8 @@ const base = import.meta.env.BASE_URL;
       class="mb-4"
     />
     <div class="top-0 left-0 w-full bg-white/80 px-8 pb-4 text-lg">
-      <h2 class="not-sr-only">{{ proverb.title }}</h2>
-      <hr class="not-sr-only my-2" />
+      <h2 v-if="isEmbedded">{{ proverb.title }}</h2>
+      <hr v-if="isEmbedded" class="my-2" />
       <h3>{{ proverb.original || "" }}</h3>
     </div>
     <div class="bottom-0 left-0 m-0 w-full bg-white/90 px-8 pb-12">

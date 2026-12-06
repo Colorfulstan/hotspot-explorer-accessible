@@ -24,8 +24,10 @@ const { proverbs } = useProverbs();
     />
     <ul class="sm:absolute sm:inset-0">
       <template v-for="p of proverbs" :key="p.id">
-        <HotspotDetail :proverb="p" class="max-sm:sr-only" />
-        <HotspotContent :proverb="p" class="not-sr-only sm:hidden" />
+        <HotspotDetail :proverb="p" class="max-sm:hidden" />
+        <li class="sm:hidden">
+          <HotspotContent :proverb="p" />
+        </li>
       </template>
     </ul>
   </div>

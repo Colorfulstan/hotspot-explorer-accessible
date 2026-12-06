@@ -9,7 +9,7 @@ import HotspotExplorer from "./components/HotspotExplorer.vue";
         Die niederländischen Sprichwörter von Pieter Bruegel (1559)
       </h1>
     </header>
-    <main>
+    <main class="w-full">
       <HotspotExplorer />
     </main>
     <footer class="max-w-7xl p-8">
