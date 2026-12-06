@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { useProverbs } from "../composables/useProverbs.ts";
 import HotspotDetail from "./HotspotDetail.vue";
-import HotspotAsListItem from "./HotspotAsListItem.vue";
+import HotspotContent from "./HotspotContent.vue";
 
 const base = import.meta.env.BASE_URL;
 const { proverbs } = useProverbs();
@@ -28,7 +28,7 @@ const { proverbs } = useProverbs();
           :proverb="p"
           class="sr-only sm:not-sr-only sm:absolute sm:w-6"
         />
-        <HotspotAsListItem :proverb="p" class="not-sr-only sm:hidden" />
+        <HotspotContent :proverb="p" class="not-sr-only sm:hidden" />
       </template>
     </ul>
   </div>
