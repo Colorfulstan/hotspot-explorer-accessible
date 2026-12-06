@@ -57,7 +57,8 @@
   "lint-staged": {
     "*.{ts,vue,js}": [
       "eslint --cache --fix",
-      "prettier --write"
+      "prettier --write",
+      "vitest related --run"
     ],
     "*.{json,md,css,html,yaml,yml}": "prettier --write"
   }
