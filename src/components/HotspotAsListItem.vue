@@ -1,17 +1,40 @@
 <script setup lang="ts">
 import type { IProverb } from "../composables/useProverbs.ts";
 
-const props = defineProps<{
+const { proverb } = defineProps<{
   proverb: IProverb;
+  isEmbedded?: boolean;
 }>();
+
+const base = import.meta.env.BASE_URL;
 </script>
 
 <template>
-  <li>
-    <img srcset="" :alt="props.proverb.scene" />
-    <h2>{{ props.proverb.original || "" }}</h2>
-    <div>{{ props.proverb.content }}</div>
-  </li>
+  <component
+    :is="isEmbedded ? 'div' : 'li'"
+    class="group relative overflow-hidden border-b border-gray-300"
+  >
+    <img
+      :src="`${base}proverbs/${proverb.id}-480.webp`"
+      :srcset="
+        [320, 480, 640]
+          .map((w) => `${base}proverbs/${proverb.id}-${w}.webp ${w}w`)
+          .join(', ')
+      "
+      :alt="proverb.scene"
+      width="640"
+      height="480"
+      class="mb-4"
+    />
+    <div class="top-0 left-0 w-full bg-white/80 px-8 pb-4 text-lg">
+      <h2 class="not-sr-only">{{ proverb.title }}</h2>
+      <hr class="not-sr-only my-2" />
+      <h3>{{ proverb.original || "" }}</h3>
+    </div>
+    <div class="bottom-0 left-0 m-0 w-full bg-white/90 px-8 pb-12">
+      {{ proverb.content }}
+    </div>
+  </component>
 </template>
 
 <style scoped></style>
