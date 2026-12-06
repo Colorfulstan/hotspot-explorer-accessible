@@ -1,3 +1,4 @@
+import { expect, within } from "storybook/test";
 import preview from "../../.storybook/preview";
 import type { ViewportKey } from "../../.storybook/viewports";
 import HotspotExplorer from "./HotspotExplorer.vue";
@@ -17,10 +18,86 @@ const at = (value: ViewportKey) => ({
 
 export const Default = meta.story({});
 
+const title = "Wer Feuer frisst, scheißt Funken";
+
+Default.test(
+  "opens a named dialog with focus on its close button",
+  async ({ canvas, userEvent }) => {
+    await userEvent.click(canvas.getByRole("button", { name: title }));
+
+    const dialog = await canvas.findByRole("dialog", { name: title });
+    await expect(
+      within(dialog).getByRole("button", { name: "Schließen" }),
+    ).toHaveFocus();
+  },
+);
+
+Default.test(
+  "returns focus to the hotspot after closing with the button",
+  async ({ canvas, userEvent }) => {
+    const hotspot = canvas.getByRole("button", { name: title });
+    await userEvent.click(hotspot);
+    const dialog = await canvas.findByRole("dialog", { name: title });
+
+    await userEvent.click(
+      within(dialog).getByRole("button", { name: "Schließen" }),
+    );
+
+    await expect(dialog).not.toBeVisible();
+    await expect(hotspot).toHaveFocus();
+  },
+);
+
+Default.test(
+  "marks the Dutch original as Dutch",
+  async ({ canvas, userEvent }) => {
+    await userEvent.click(canvas.getByRole("button", { name: title }));
+    const dialog = await canvas.findByRole("dialog", { name: title });
+
+    await expect(
+      within(dialog).getByText("Wie vuur eet, schijt vonken"),
+    ).toHaveAttribute("lang", "nl");
+  },
+);
+
 export const ListOnSmallScreens = meta.story({
   name: "small screens show it as list item",
   ...at("belowSm"),
 });
+
+ListOnSmallScreens.test(
+  "hides the hotspots from everyone, not just visually",
+  async ({ canvas }) => {
+    await expect(canvas.queryByRole("button", { name: title })).toBeNull();
+    await expect(canvas.getAllByRole("listitem")).toHaveLength(7);
+  },
+);
+
+ListOnSmallScreens.test(
+  "puts the first tab stop on a visible entry",
+  async ({ canvas, userEvent }) => {
+    await userEvent.tab();
+
+    const summary = canvas.getByText(title, { selector: "summary" });
+    await expect(summary).toHaveFocus();
+    await expect(summary).toBeVisible();
+  },
+);
+
+// Simulated Enter/Escape don't trigger native browser behaviour (toggling <details>, closing <dialog>), so these tests click
+ListOnSmallScreens.test(
+  "shows the meaning once an entry is opened",
+  async ({ canvas, userEvent }) => {
+    const summary = canvas.getByText(title, { selector: "summary" });
+
+    await userEvent.click(summary);
+
+    const entry = within(summary.closest("details")!);
+    await expect(
+      entry.getByText("Wer Gefährliches unternimmt", { exact: false }),
+    ).toBeVisible();
+  },
+);
 
 export const Phone = meta.story({ name: "Works on phones", ...at("phone") });
 
