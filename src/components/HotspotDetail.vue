@@ -17,7 +17,10 @@ const positioningStyle = computed(() => {
 </script>
 
 <template>
-  <li class="-translate-x-1/2 -translate-y-1/2" :style="positioningStyle">
+  <li
+    class="absolute w-6 -translate-x-1/2 -translate-y-1/2"
+    :style="positioningStyle"
+  >
     <button
       type="button"
       :aria-label="proverb.title"
